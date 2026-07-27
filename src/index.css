@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #655A7C; /* Dolphin grey-purple - deep, sophisticated, muted dark grey-lavender background */
+  --color-brand-card: #4E3B53; /* Deep Plum - rich, dark matte purple card color */
+  --color-brand-accent: #FFFFFF; /* Pure White - reserved for highest-priority call-to-actions */
+  --color-brand-accent-hover: #F0EDF5; /* Soft light-grey lavender on hover states */
+  --color-brand-dark: #4E3B53; /* Deep Plum - for premium text readability on pure white backgrounds */
+  --color-brand-border: #7B6F94; /* Soft harmonized grey-lavender border */
+  --color-brand-text: #FFFFFF; /* Pure White - primary typography */
+  --color-brand-text-muted: #EFEDF6; /* Soft Orchid - secondary typography & descriptors */
+  --color-brand-secondary-accent: #AB92BF; /* Amethyst - inactive tabs / accents */
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+.dark {
+  --color-brand-bg: #655A7C;
+  --color-brand-card: #4E3B53;
+  --color-brand-accent: #FFFFFF;
+  --color-brand-accent-hover: #F0EDF5;
+  --color-brand-dark: #4E3B53;
+  --color-brand-border: #7B6F94;
+  --color-brand-text: #FFFFFF;
+  --color-brand-text-muted: #EFEDF6;
+  --color-brand-secondary-accent: #AB92BF;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom scrollbar to keep it sleek */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-accent);
+}

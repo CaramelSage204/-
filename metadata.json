@@ -1,0 +1,8 @@
+{
+  "name": "дизайн",
+  "description": "Wektor to innowacyjna platforma łącząca wykwalifikowanych psychologów, studentów psychologii i pacjentów poszukujących wsparcia online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
